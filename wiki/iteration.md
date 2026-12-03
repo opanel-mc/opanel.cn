@@ -20,8 +20,8 @@
 1. 以最新的`main`分支为基底创建新分支或fork，然后提交代码。
 2. 创建PR，通过`close`关键字链接该PR能解决的issue，并简要说明该PR的内容和改动。
 3. 将PR添加到对应的Milestone和Projects，并在Projects中将该PR置为`In Progress`。
-4. 等待CI/CD成功通过。
-5. 由项目负责人review后即可合并到`main`分支。（项目组负责人的PR除外）
+4. 进入AI code review循环，直到Bot不再提出新的审查意见（注：不是所有审查意见都要采纳）
+5. CI/CD通过后，由项目负责人approve后即可合并到`main`分支。（项目组负责人的PR除外）
 
 :::warning 注意
 
