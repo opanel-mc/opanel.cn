@@ -152,6 +152,7 @@ export default defineConfig({
 
     socialLinks: [
       { icon: "qq", link: "https://qm.qq.com/q/1t1VHv1eHa" },
+      { icon: "discord", link: "https://discord.gg/agFxufTMqC" },
       { icon: "github", link: "https://github.com/opanel-mc/opanel" },
     ],
 
